@@ -216,3 +216,23 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Project specific - credentials & secrets
+.env
+
+# Project specific - media files
+*.mp4
+*.mp3
+*.mkv
+*.avi
+*.wav
+*.pptx
+
+# Project specific - output files
+*_transcribed.txt
+*.md
+!README.md
+
+# Project specific - environments
+myenv*/
